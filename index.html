@@ -1,0 +1,952 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KJ Handyman Services | Reliable, Affordable, Done Right</title>
+  <meta name="description" content="KJ Handyman Services - Reliable, Affordable, Done Right. Serving Oshawa, Ontario and surrounding areas with trusted handyman services." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700;800&family=Oswald:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+  <style>
+    :root {
+      --navy-950: #0a1626;
+      --navy-900: #0d1b2a;
+      --navy-800: #12253b;
+      --slate-100: #f3f5f8;
+      --slate-300: #cfd7e3;
+      --text: #12233a;
+      --white: #ffffff;
+      --accent: #f59e0b;
+      --accent-deep: #d97706;
+      --shadow: 0 20px 40px rgba(10, 22, 38, 0.16);
+      --radius-lg: 18px;
+      --radius-md: 12px;
+      --max: 1120px;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "Barlow", "Segoe UI", sans-serif;
+      color: var(--text);
+      background:
+        radial-gradient(circle at 10% 0%, rgba(245, 158, 11, 0.12) 0, transparent 36%),
+        radial-gradient(circle at 90% 10%, rgba(18, 37, 59, 0.14) 0, transparent 35%),
+        var(--white);
+      line-height: 1.55;
+    }
+
+    img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .container {
+      width: min(var(--max), 92vw);
+      margin: 0 auto;
+    }
+
+    .section {
+      padding: 88px 0;
+    }
+
+    .section-title {
+      font-family: "Oswald", sans-serif;
+      letter-spacing: 0.5px;
+      text-transform: uppercase;
+      font-size: clamp(1.8rem, 2vw, 2.2rem);
+      color: var(--navy-900);
+      margin-bottom: 10px;
+    }
+
+    .section-subtitle {
+      color: #41556e;
+      max-width: 720px;
+      margin-bottom: 34px;
+      font-size: 1.05rem;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      background: rgba(10, 22, 38, 0.95);
+      border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(6px);
+    }
+
+    .nav-wrap {
+      width: min(var(--max), 94vw);
+      margin: 0 auto;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      min-height: 76px;
+      gap: 24px;
+    }
+
+    .brand {
+      text-decoration: none;
+      color: var(--white);
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      font-weight: 700;
+      letter-spacing: 0.4px;
+    }
+
+    .brand-badge {
+      width: 34px;
+      height: 34px;
+      border-radius: 8px;
+      background: linear-gradient(140deg, var(--accent), #fbbf24);
+      color: #1f2937;
+      display: grid;
+      place-items: center;
+      font-family: "Oswald", sans-serif;
+      font-size: 1.1rem;
+    }
+
+    .brand-text {
+      display: flex;
+      flex-direction: column;
+      line-height: 1;
+    }
+
+    .brand-top {
+      font-size: 1.02rem;
+      font-weight: 700;
+    }
+
+    .brand-bottom {
+      font-size: 0.72rem;
+      font-weight: 500;
+      color: #b8c3d4;
+      margin-top: 4px;
+      letter-spacing: 0.6px;
+    }
+
+    .menu-toggle {
+      display: none;
+      border: 0;
+      background: transparent;
+      color: var(--white);
+      font-size: 1.35rem;
+      cursor: pointer;
+    }
+
+    .nav-links {
+      display: flex;
+      list-style: none;
+      gap: 22px;
+      align-items: center;
+    }
+
+    .nav-links a {
+      color: #f4f7fb;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 0.97rem;
+      transition: color 0.2s ease;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus-visible {
+      color: var(--accent);
+    }
+
+    .hero {
+      padding: 88px 0 74px;
+    }
+
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 36px;
+      align-items: center;
+    }
+
+    .kicker {
+      display: inline-flex;
+      gap: 8px;
+      align-items: center;
+      background: #fff8eb;
+      color: #9a5805;
+      border: 1px solid #ffdca6;
+      border-radius: 999px;
+      padding: 8px 14px;
+      font-weight: 700;
+      font-size: 0.85rem;
+      margin-bottom: 14px;
+    }
+
+    .hero h1 {
+      font-family: "Oswald", sans-serif;
+      text-transform: uppercase;
+      line-height: 1.1;
+      font-size: clamp(2.1rem, 5vw, 3.4rem);
+      color: var(--navy-900);
+      margin-bottom: 14px;
+    }
+
+    .hero p {
+      font-size: 1.08rem;
+      color: #334b66;
+      max-width: 55ch;
+      margin-bottom: 24px;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 12px;
+      margin-bottom: 22px;
+    }
+
+    .btn {
+      border: 0;
+      text-decoration: none;
+      cursor: pointer;
+      padding: 12px 18px;
+      border-radius: 11px;
+      font-weight: 700;
+      transition: transform 0.2s ease, background 0.2s ease;
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: #1b2433;
+    }
+
+    .btn-primary:hover,
+    .btn-primary:focus-visible {
+      background: #f8b039;
+      transform: translateY(-1px);
+    }
+
+    .btn-secondary {
+      background: var(--navy-900);
+      color: var(--white);
+    }
+
+    .btn-secondary:hover,
+    .btn-secondary:focus-visible {
+      background: #1a2d45;
+      transform: translateY(-1px);
+    }
+
+    .hero-trust {
+      display: flex;
+      gap: 18px;
+      flex-wrap: wrap;
+      color: #3d5570;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    .hero-trust i {
+      color: var(--accent-deep);
+      margin-right: 5px;
+    }
+
+    .hero-image {
+      border-radius: var(--radius-lg);
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      border: 6px solid var(--white);
+    }
+
+    .hero-image img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      aspect-ratio: 4 / 3;
+    }
+
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1.05fr 0.95fr;
+      gap: 30px;
+      align-items: start;
+    }
+
+    .about-panel,
+    .flyer-panel {
+      background: var(--white);
+      border: 1px solid #d9e1ec;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 14px 26px rgba(17, 35, 57, 0.07);
+    }
+
+    .about-panel {
+      padding: 26px;
+    }
+
+    .about-top {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 16px;
+    }
+
+    .profile-image {
+      width: 92px;
+      height: 92px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 4px solid #ffe3b0;
+      box-shadow: 0 10px 20px rgba(245, 158, 11, 0.18);
+    }
+
+    .about-copy p + p {
+      margin-top: 11px;
+    }
+
+    .stats-bar {
+      margin-top: 18px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+    }
+
+    .stat {
+      background: #f6f8fb;
+      border: 1px solid #dee7f3;
+      border-radius: var(--radius-md);
+      padding: 12px 10px;
+      text-align: center;
+    }
+
+    .stat strong {
+      display: block;
+      font-size: 1.2rem;
+      color: var(--navy-900);
+      font-family: "Oswald", sans-serif;
+      letter-spacing: 0.2px;
+    }
+
+    .stat span {
+      color: #4e627a;
+      font-size: 0.86rem;
+      font-weight: 600;
+    }
+
+    .flyer-panel {
+      padding: 18px;
+    }
+
+    .flyer-tag {
+      display: inline-block;
+      padding: 5px 10px;
+      font-size: 0.75rem;
+      font-weight: 700;
+      border-radius: 999px;
+      background: #fff4df;
+      color: #8a4e05;
+      margin-bottom: 12px;
+      text-transform: uppercase;
+      letter-spacing: 0.4px;
+    }
+
+    .flyer-panel img {
+      border-radius: 14px;
+      box-shadow: 0 16px 30px rgba(16, 34, 54, 0.25);
+      border: 1px solid #d6deea;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border: 1px solid #d8e1ee;
+      border-radius: var(--radius-lg);
+      padding: 24px 22px;
+      box-shadow: 0 10px 24px rgba(17, 34, 55, 0.08);
+    }
+
+    .service-icon {
+      width: 46px;
+      height: 46px;
+      border-radius: 10px;
+      display: grid;
+      place-items: center;
+      background: linear-gradient(140deg, #ffe8c2, #ffd48b);
+      color: #8d5106;
+      font-size: 1.2rem;
+      margin-bottom: 12px;
+    }
+
+    .service-card h3 {
+      font-family: "Oswald", sans-serif;
+      color: var(--navy-900);
+      font-size: 1.35rem;
+      margin-bottom: 10px;
+      text-transform: uppercase;
+    }
+
+    .service-card ul {
+      list-style: none;
+      display: grid;
+      gap: 7px;
+    }
+
+    .service-card li {
+      position: relative;
+      padding-left: 16px;
+      color: #334a63;
+      font-weight: 500;
+    }
+
+    .service-card li::before {
+      content: "";
+      position: absolute;
+      left: 0;
+      top: 0.62em;
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: var(--accent);
+    }
+
+    .why-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .why-item {
+      background: linear-gradient(170deg, #11243a, #0d1b2a);
+      color: var(--white);
+      border-radius: var(--radius-lg);
+      padding: 26px 20px;
+      box-shadow: var(--shadow);
+      text-align: center;
+    }
+
+    .why-item i {
+      font-size: 1.6rem;
+      color: var(--accent);
+      margin-bottom: 10px;
+    }
+
+    .why-item h3 {
+      font-family: "Oswald", sans-serif;
+      margin-bottom: 8px;
+      text-transform: uppercase;
+      font-size: 1.2rem;
+    }
+
+    .testimonials-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 18px;
+    }
+
+    .testimonial {
+      background: var(--white);
+      border: 1px solid #d8e1ee;
+      border-radius: var(--radius-lg);
+      padding: 22px;
+      box-shadow: 0 10px 22px rgba(16, 32, 52, 0.07);
+    }
+
+    .stars {
+      color: var(--accent);
+      margin-bottom: 12px;
+      font-size: 0.95rem;
+    }
+
+    .testimonial p {
+      color: #39506a;
+      margin-bottom: 12px;
+    }
+
+    .testimonial strong {
+      color: var(--navy-900);
+      font-size: 0.97rem;
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr;
+      gap: 22px;
+      align-items: start;
+    }
+
+    .contact-card,
+    .form-card {
+      background: var(--white);
+      border: 1px solid #d7e1ed;
+      border-radius: var(--radius-lg);
+      box-shadow: 0 12px 24px rgba(15, 30, 49, 0.08);
+      padding: 24px;
+    }
+
+    .contact-card h3,
+    .form-card h3 {
+      font-family: "Oswald", sans-serif;
+      text-transform: uppercase;
+      color: var(--navy-900);
+      margin-bottom: 12px;
+      font-size: 1.3rem;
+    }
+
+    .contact-links {
+      display: grid;
+      gap: 10px;
+      margin: 18px 0;
+    }
+
+    .contact-links a {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      text-decoration: none;
+      color: var(--navy-900);
+      font-weight: 700;
+    }
+
+    .contact-links a:hover,
+    .contact-links a:focus-visible {
+      color: var(--accent-deep);
+    }
+
+    .label {
+      display: block;
+      font-weight: 700;
+      margin-bottom: 5px;
+      color: #233b58;
+      font-size: 0.92rem;
+    }
+
+    input,
+    select,
+    textarea {
+      width: 100%;
+      font: inherit;
+      border: 1px solid #c9d5e5;
+      border-radius: 10px;
+      padding: 11px 12px;
+      margin-bottom: 12px;
+      background: #fdfefe;
+    }
+
+    input:focus,
+    select:focus,
+    textarea:focus {
+      outline: 2px solid #facc77;
+      border-color: #f3b954;
+    }
+
+    textarea {
+      min-height: 118px;
+      resize: vertical;
+    }
+
+    .success-msg {
+      display: none;
+      margin-top: 10px;
+      background: #e9f9ef;
+      border: 1px solid #9ad9aa;
+      color: #1e6d37;
+      border-radius: 10px;
+      padding: 11px 12px;
+      font-weight: 600;
+      font-size: 0.95rem;
+    }
+
+    footer {
+      background: #0b1727;
+      color: #d3deeb;
+      padding: 34px 0;
+      margin-top: 30px;
+    }
+
+    .footer-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 12px;
+      font-size: 0.95rem;
+    }
+
+    .footer-grid a {
+      color: #ffd084;
+      text-decoration: none;
+    }
+
+    .reveal {
+      opacity: 0;
+      transform: translateY(16px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .reveal.in-view {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 980px) {
+      .menu-toggle {
+        display: inline-flex;
+      }
+
+      .nav-links {
+        position: absolute;
+        left: 0;
+        right: 0;
+        top: 76px;
+        background: var(--navy-950);
+        flex-direction: column;
+        align-items: stretch;
+        gap: 0;
+        border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+
+      .nav-links.open {
+        max-height: 320px;
+      }
+
+      .nav-links li {
+        border-top: 1px solid rgba(255, 255, 255, 0.08);
+      }
+
+      .nav-links a {
+        padding: 12px 20px;
+        display: block;
+      }
+
+      .hero-grid,
+      .about-grid,
+      .services-grid,
+      .why-grid,
+      .testimonials-grid,
+      .contact-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .stats-bar {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 72px 0;
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav-wrap" aria-label="Main navigation">
+      <a href="#home" class="brand" aria-label="KJ Handyman Services home">
+        <span class="brand-badge">KJ</span>
+        <span class="brand-text">
+          <span class="brand-top">KJ Handyman Services</span>
+          <span class="brand-bottom">Reliable, Affordable, Done Right</span>
+        </span>
+      </a>
+      <button class="menu-toggle" id="menuToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Open navigation menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#why">Why Kyle</a></li>
+        <li><a href="#testimonials">Testimonials</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="container hero-grid reveal">
+        <div>
+          <span class="kicker"><i class="fa-solid fa-screwdriver-wrench"></i> Trusted Local Handyman</span>
+          <h1>Reliable, Affordable, Done Right</h1>
+          <p>Kyle Johnson helps homeowners in Oshawa, Ontario and surrounding areas with quality repairs, interior work, and outdoor projects you can count on.</p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary"><i class="fa-solid fa-file-circle-plus"></i> Get a Free Quote</a>
+            <a href="tel:+15145550147" class="btn btn-secondary"><i class="fa-solid fa-phone"></i> Call (514) 555-0147</a>
+          </div>
+          <div class="hero-trust">
+            <span><i class="fa-solid fa-badge-check"></i> 10+ years experience</span>
+            <span><i class="fa-solid fa-star"></i> 5 stars / 120 reviews</span>
+            <span><i class="fa-solid fa-house"></i> 300+ jobs completed</span>
+          </div>
+        </div>
+        <div class="hero-image">
+          <img src="https://placehold.co/900x680?text=Handyman+At+Work" alt="Handyman working on a home repair" />
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <h2 class="section-title reveal">About Kyle</h2>
+        <p class="section-subtitle reveal">Kyle Johnson is the kind of handyman neighbors recommend. He shows up on time, explains the work clearly, and treats your home with respect.</p>
+        <div class="about-grid">
+          <article class="about-panel reveal">
+            <div class="about-top">
+              <img src="https://placehold.co/220x220?text=Kyle+Johnson" alt="Kyle Johnson profile photo" class="profile-image" />
+              <div>
+                <h3 style="font-family: Oswald, sans-serif; text-transform: uppercase; color: var(--navy-900);">Kyle Johnson</h3>
+                <p style="color:#526b86; font-weight:600;">Owner, KJ Handyman Services</p>
+              </div>
+            </div>
+            <div class="about-copy">
+              <p>From quick fixes to full room touch-ups, Kyle focuses on practical solutions that last. Whether it is a repair, refresh, or seasonal outdoor job, you get dependable workmanship and fair pricing every time.</p>
+              <p>Serving homeowners across Oshawa, Ontario and surrounding areas, Kyle takes pride in friendly service and quality you can trust.</p>
+            </div>
+            <div class="stats-bar" aria-label="Business stats">
+              <div class="stat"><strong>10+ Years</strong><span>Experience</span></div>
+              <div class="stat"><strong>300+ Jobs</strong><span>Completed</span></div>
+              <div class="stat"><strong>5 Stars</strong><span>120 Reviews</span></div>
+            </div>
+          </article>
+
+          <aside class="flyer-panel reveal">
+            <span class="flyer-tag">Featured Flyer</span>
+            <img src="flyer.jpg" alt="KJ Handyman Services flyer" />
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="services">
+      <div class="container">
+        <h2 class="section-title reveal">Services</h2>
+        <p class="section-subtitle reveal">Clear categories, honest work, and attention to detail from start to finish.</p>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-wrench"></i></div>
+            <h3>Fix or Repair</h3>
+            <ul>
+              <li>Toilets</li>
+              <li>Drains</li>
+              <li>Garage doors</li>
+              <li>Showers</li>
+              <li>Sinks</li>
+              <li>Doors</li>
+              <li>Windows</li>
+              <li>Screens</li>
+              <li>Roof</li>
+              <li>Lights</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-tree"></i></div>
+            <h3>Landscaping</h3>
+            <ul>
+              <li>Leaves</li>
+              <li>Gutters</li>
+              <li>Driveway sealing</li>
+              <li>Staining</li>
+              <li>Decks</li>
+              <li>Cutting trees</li>
+              <li>Pulling shrubs</li>
+              <li>Fences</li>
+            </ul>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon"><i class="fa-solid fa-house"></i></div>
+            <h3>Interior</h3>
+            <ul>
+              <li>Painting</li>
+              <li>Refinish floors</li>
+              <li>Carpet repair</li>
+              <li>Hanging pictures</li>
+              <li>Fixing vanities</li>
+              <li>Change lightbulbs</li>
+              <li>Smoke detectors</li>
+              <li>Cabinets &amp; cabinet drawers</li>
+              <li>Door knobs</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <h2 class="section-title reveal">Why Choose Kyle</h2>
+        <div class="why-grid">
+          <article class="why-item reveal">
+            <i class="fa-solid fa-bolt"></i>
+            <h3>Fast Service</h3>
+            <p>Prompt response times and efficient scheduling so your home projects keep moving.</p>
+          </article>
+          <article class="why-item reveal">
+            <i class="fa-solid fa-scale-balanced"></i>
+            <h3>Fair Pricing</h3>
+            <p>Transparent quotes with practical recommendations that respect your budget.</p>
+          </article>
+          <article class="why-item reveal">
+            <i class="fa-solid fa-handshake"></i>
+            <h3>Friendly &amp; Professional</h3>
+            <p>Clear communication, clean workmanship, and service that feels local and personal.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="testimonials">
+      <div class="container">
+        <h2 class="section-title reveal">Testimonials</h2>
+        <div class="testimonials-grid">
+          <article class="testimonial reveal">
+            <div class="stars" aria-label="Five star rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p>"Kyle fixed our leaking sink and replaced a broken door handle in one visit. Super respectful and very efficient."</p>
+            <strong>- Martin R.</strong>
+          </article>
+          <article class="testimonial reveal">
+            <div class="stars" aria-label="Five star rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p>"We hired Kyle for deck staining and fence repairs. The work was clean, solid, and completed exactly when promised."</p>
+            <strong>- Sophie L.</strong>
+          </article>
+          <article class="testimonial reveal">
+            <div class="stars" aria-label="Five star rating">
+              <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+            </div>
+            <p>"Friendly, honest, and skilled. Kyle handled painting and cabinet drawer fixes that had been on our list for months."</p>
+            <strong>- Daniel P.</strong>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <h2 class="section-title reveal">Contact &amp; Free Quote</h2>
+        <p class="section-subtitle reveal">Tell us what you need and Kyle will get back to you with a straightforward quote.</p>
+
+        <div class="contact-grid">
+          <aside class="contact-card reveal">
+            <h3>KJ Handyman Services</h3>
+            <p><strong>Service Area:</strong> Oshawa, Ontario &amp; surrounding areas</p>
+            <div class="contact-links">
+              <a href="tel:+15145550147"><i class="fa-solid fa-phone"></i> (514) 555-0147</a>
+              <a href="mailto:kyle@kjhandyman.com"><i class="fa-solid fa-envelope"></i> kyle@kjhandyman.com</a>
+            </div>
+            <p>Reliable, Affordable, Done Right</p>
+          </aside>
+
+          <form class="form-card reveal" id="quoteForm">
+            <h3>Request a Quote</h3>
+
+            <label class="label" for="name">Name</label>
+            <input id="name" name="name" type="text" required />
+
+            <label class="label" for="phone">Phone</label>
+            <input id="phone" name="phone" type="tel" required />
+
+            <label class="label" for="email">Email</label>
+            <input id="email" name="email" type="email" required />
+
+            <label class="label" for="service">Service Needed</label>
+            <select id="service" name="service" required>
+              <option value="">Select a service...</option>
+              <option>Toilets</option><option>Drains</option><option>Garage doors</option><option>Showers</option><option>Sinks</option><option>Doors</option><option>Windows</option><option>Screens</option><option>Roof</option><option>Lights</option>
+              <option>Leaves</option><option>Gutters</option><option>Driveway sealing</option><option>Staining</option><option>Decks</option><option>Cutting trees</option><option>Pulling shrubs</option><option>Fences</option>
+              <option>Painting</option><option>Refinish floors</option><option>Carpet repair</option><option>Hanging pictures</option><option>Fixing vanities</option><option>Change lightbulbs</option><option>Smoke detectors</option><option>Cabinets &amp; cabinet drawers</option><option>Door knobs</option>
+            </select>
+
+            <label class="label" for="message">Message</label>
+            <textarea id="message" name="message" placeholder="Tell us a little about the project..."></textarea>
+
+            <button class="btn btn-primary" type="submit"><i class="fa-solid fa-paper-plane"></i> Send Request</button>
+            <p id="successMessage" class="success-msg" role="status" aria-live="polite">Thanks. Your quote request was sent successfully. Kyle will contact you soon.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-grid">
+      <p><strong>KJ Handyman Services</strong> | Oshawa, Ontario &amp; surrounding areas</p>
+      <p><a href="tel:+15145550147">(514) 555-0147</a> | <a href="mailto:kyle@kjhandyman.com">kyle@kjhandyman.com</a></p>
+      <p>&copy; <span id="year"></span> KJ Handyman Services. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script>
+    const menuToggle = document.getElementById("menuToggle");
+    const navLinks = document.getElementById("navLinks");
+
+    menuToggle.addEventListener("click", () => {
+      const open = navLinks.classList.toggle("open");
+      menuToggle.setAttribute("aria-expanded", String(open));
+      menuToggle.innerHTML = open
+        ? '<i class="fa-solid fa-xmark"></i>'
+        : '<i class="fa-solid fa-bars"></i>';
+    });
+
+    document.querySelectorAll(".nav-links a").forEach((link) => {
+      link.addEventListener("click", () => {
+        navLinks.classList.remove("open");
+        menuToggle.setAttribute("aria-expanded", "false");
+        menuToggle.innerHTML = '<i class="fa-solid fa-bars"></i>';
+      });
+    });
+
+    const sectionsToReveal = document.querySelectorAll(".reveal");
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("in-view");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.12 }
+    );
+
+    sectionsToReveal.forEach((el) => observer.observe(el));
+
+    const quoteForm = document.getElementById("quoteForm");
+    const successMessage = document.getElementById("successMessage");
+
+    quoteForm.addEventListener("submit", (event) => {
+      event.preventDefault();
+      successMessage.style.display = "block";
+      quoteForm.reset();
+      setTimeout(() => {
+        successMessage.style.display = "none";
+      }, 5000);
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
+
